@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "source": {
+    "name": "English collocations",
+    "date": "2026-11-29",
+    "language": "English",
+    "translation_language": "Russian"
+  },
+  "entries": [
+    {
+      "id": "awkward-wording",
+      "english": "awkward wording",
+      "part_of_speech": "collocation (adjective + noun)",
+      "category": "negative",
+      "translations_ru": [
+        "неуклюжая формулировка",
+        "неестественные формулировки",
+        "неудачный выбор слов"
+      ],
+      "example_en": "The reviewer missed some awkward wording in the CV.",
+      "example_ru": "При проверке резюме пропустили несколько неуклюжих формулировок.",
+      "usage_note_ru": "О формулировках, которые звучат неестественно, неудобочитаемо или неясно, даже если грамматически правильны.",
+      "tags": [
+        "writing",
+        "editing",
+        "collocation",
+        "priority-review"
+      ]
+    },
+    {
+      "id": "stylistic-flaws",
+      "english": "stylistic flaws",
+      "part_of_speech": "collocation (adjective + plural noun)",
+      "category": "negative",
+      "translations_ru": [
+        "стилистические недостатки",
+        "стилистические недочёты",
+        "стилистические погрешности"
+      ],
+      "example_en": "The final review should identify stylistic flaws.",
+      "example_ru": "Окончательная проверка должна выявлять стилистические недостатки.",
+      "usage_note_ru": "О недостатках стиля текста, например тоне, повторениях или неуместных формулировках. Flaw — недостаток, изъян.",
+      "tags": [
+        "writing",
+        "editing",
+        "collocation",
+        "priority-review"
+      ]
+    },
+    {
+      "id": "linguistic-infelicities",
+      "english": "linguistic infelicities",
+      "part_of_speech": "collocation (adjective + plural noun)",
+      "category": "negative",
+      "translations_ru": [
+        "языковые погрешности",
+        "неудачные языковые формулировки",
+        "стилистические шероховатости"
+      ],
+      "example_en": "The report is accurate but contains a few linguistic infelicities.",
+      "example_ru": "Отчёт точен, но содержит несколько языковых погрешностей.",
+      "usage_note_ru": "Формальное, несколько книжное сочетание. Для повседневной речи чаще подходят awkward wording или minor language issues.",
+      "tags": [
+        "writing",
+        "editing",
+        "collocation",
+        "formal",
+        "priority-review"
+      ]
+    }
+  ]
+}
