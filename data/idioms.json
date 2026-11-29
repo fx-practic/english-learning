@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": {
+    "name": "English idioms",
+    "date": "2026-11-29",
+    "language": "English",
+    "translation_language": "Russian"
+  },
+  "entries": [
+    {
+      "id": "rough-edges",
+      "english": "rough edges",
+      "part_of_speech": "idiomatic noun phrase",
+      "category": "negative",
+      "translations_ru": [
+        "шероховатости",
+        "мелкие недостатки",
+        "недоработки",
+        "неотшлифованные детали"
+      ],
+      "example_en": "The document still has a few rough edges.",
+      "example_ru": "В документе ещё остались некоторые шероховатости.",
+      "usage_note_ru": "/rʌf ˈedʒɪz/. Буквально — шероховатые края; переносно — мелкие недостатки, которые можно устранить. Smooth out the rough edges — устранить шероховатости, довести до ума.",
+      "tags": [
+        "writing",
+        "editing",
+        "idiom",
+        "priority-review"
+      ]
+    }
+  ]
+}
