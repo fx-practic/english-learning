@@ -856,6 +856,27 @@
         "behaviour",
         "social-interaction"
       ]
+    },
+    {
+      "id": "infelicities",
+      "english": "infelicities",
+      "part_of_speech": "noun (plural)",
+      "category": "negative",
+      "translations_ru": [
+        "неудачные формулировки",
+        "стилистические погрешности",
+        "неуместные выражения",
+        "мелкие языковые недочёты"
+      ],
+      "example_en": "The final review identified several linguistic infelicities.",
+      "example_ru": "При окончательной проверке выявили несколько неудачных языковых формулировок.",
+      "usage_note_ru": "Единственное число: infelicity /ˌɪn.fəˈlɪs.ə.ti/; множественное: infelicities /ˌɪn.fəˈlɪs.ə.tiz/. Формальное слово, особенно о неудачном выборе слов или стилистических погрешностях.",
+      "tags": [
+        "writing",
+        "editing",
+        "formal",
+        "priority-review"
+      ]
     }
   ]
 }
