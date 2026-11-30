@@ -140,6 +140,78 @@
         "problem-solving",
         "collocation"
       ]
+    },
+    {
+      "id": "match-the-expected-result",
+      "english": "match the expected result",
+      "part_of_speech": "collocation (verb + noun phrase)",
+      "category": "software-testing",
+      "translations_ru": [
+        "соответствовать ожидаемому результату",
+        "совпадать с ожидаемым результатом"
+      ],
+      "example_en": "The actual result matches the expected result.",
+      "example_ru": "Фактический результат соответствует ожидаемому.",
+      "usage_note_ru": "Match — совпадать с чем-либо; прямое дополнение без предлога.",
+      "tags": [
+        "software-testing",
+        "technical-english",
+        "collocation"
+      ]
+    },
+    {
+      "id": "meet-the-requirements",
+      "english": "meet the requirements",
+      "part_of_speech": "collocation (verb + noun phrase)",
+      "category": "software-testing",
+      "translations_ru": [
+        "соответствовать требованиям",
+        "удовлетворять требованиям"
+      ],
+      "example_en": "The application meets the requirements.",
+      "example_ru": "Приложение соответствует требованиям.",
+      "usage_note_ru": "Meet в этом сочетании означает удовлетворять требованиям, а не встречать.",
+      "tags": [
+        "software-testing",
+        "technical-english",
+        "collocation"
+      ]
+    },
+    {
+      "id": "conform-to-the-specification",
+      "english": "conform to the specification",
+      "part_of_speech": "collocation (verb + preposition + noun phrase)",
+      "category": "software-testing",
+      "translations_ru": [
+        "соответствовать спецификации",
+        "соответствовать техническим требованиям"
+      ],
+      "example_en": "The product conforms to the specification.",
+      "example_ru": "Продукт соответствует спецификации.",
+      "usage_note_ru": "Conform требует предлога to; формальное выражение.",
+      "tags": [
+        "software-testing",
+        "technical-english",
+        "collocation"
+      ]
+    },
+    {
+      "id": "must-not-exceed",
+      "english": "must not exceed",
+      "part_of_speech": "phrase (modal verb + verb)",
+      "category": "software-testing",
+      "translations_ru": [
+        "не должен превышать",
+        "не должно превышать"
+      ],
+      "example_en": "The value must not exceed 50%.",
+      "example_ru": "Значение не должно превышать 50%.",
+      "usage_note_ru": "Exceed употребляется без предлога перед предельным значением.",
+      "tags": [
+        "software-testing",
+        "technical-english",
+        "collocation"
+      ]
     }
   ]
 }
