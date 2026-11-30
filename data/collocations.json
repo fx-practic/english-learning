@@ -67,6 +67,79 @@
         "formal",
         "priority-review"
       ]
+    },
+    {
+      "id": "lecturers-comment",
+      "english": "lecturer's comment",
+      "part_of_speech": "phrase (possessive noun + noun)",
+      "category": "education",
+      "translations_ru": [
+        "замечание преподавателя",
+        "комментарий преподавателя"
+      ],
+      "example_en": "I revised the report in response to the lecturer's comment.",
+      "example_ru": "Я доработал отчёт с учётом замечания преподавателя.",
+      "usage_note_ru": "Feedback — обратная связь или замечания в целом (неисчисляемое существительное); requested correction — конкретное требуемое исправление.",
+      "tags": [
+        "education",
+        "feedback",
+        "collocation"
+      ]
+    },
+    {
+      "id": "requested-correction",
+      "english": "requested correction",
+      "part_of_speech": "collocation (adjective + noun)",
+      "category": "education",
+      "translations_ru": [
+        "требуемое исправление",
+        "исправление, которое попросили внести"
+      ],
+      "example_en": "I made the requested correction to the report.",
+      "example_ru": "Я внёс в отчёт требуемое исправление.",
+      "usage_note_ru": "Обозначает конкретное исправление, а не любое замечание преподавателя.",
+      "tags": [
+        "education",
+        "feedback",
+        "editing",
+        "collocation"
+      ]
+    },
+    {
+      "id": "two-ways-to-approach-this",
+      "english": "There are two ways to approach this.",
+      "part_of_speech": "sentence pattern",
+      "category": "problem-solving",
+      "translations_ru": [
+        "Есть два способа подойти к этому вопросу",
+        "Есть два варианта решения"
+      ],
+      "example_en": "There are two ways to approach this: revise the chart or adapt the testing scenario.",
+      "example_ru": "Есть два варианта решения: изменить диаграмму или адаптировать сценарий тестирования.",
+      "usage_note_ru": "Естественный способ представить два подхода к задаче. Two ways out чаще подразумевает выход из затруднительной ситуации.",
+      "tags": [
+        "problem-solving",
+        "phrase",
+        "sentence-pattern"
+      ]
+    },
+    {
+      "id": "devise-a-realistic-testing-scenario",
+      "english": "devise a realistic testing scenario",
+      "part_of_speech": "collocation (verb + noun phrase)",
+      "category": "software-testing",
+      "translations_ru": [
+        "разработать реалистичный сценарий тестирования",
+        "придумать реалистичный сценарий тестирования"
+      ],
+      "example_en": "We need to devise a realistic testing scenario for the existing data.",
+      "example_ru": "Нам нужно разработать реалистичный сценарий тестирования для имеющихся данных.",
+      "usage_note_ru": "Devise означает продумать и разработать решение, план или сценарий; не подразумевает фальсификацию результатов.",
+      "tags": [
+        "software-testing",
+        "problem-solving",
+        "collocation"
+      ]
     }
   ]
 }
