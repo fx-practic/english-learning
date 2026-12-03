@@ -877,6 +877,25 @@
         "formal",
         "priority-review"
       ]
+    },
+    {
+      "id": "lenient",
+      "english": "lenient",
+      "part_of_speech": "adjective",
+      "category": "neutral",
+      "translations_ru": [
+        "снисходительный",
+        "нестрогий",
+        "мягкий"
+      ],
+      "example_en": "The teacher is too lenient with his students.",
+      "example_ru": "Учитель слишком снисходителен к своим ученикам.",
+      "usage_note_ru": "Произношение: /ˈliː.ni.ənt/. О человеке, правилах или наказании, которые менее строги, чем ожидается. Lenient with someone — снисходительный к кому-либо. Антоним: strict. Однокоренные слова: leniency (снисходительность), leniently (снисходительно).",
+      "tags": [
+        "behaviour",
+        "rules",
+        "education"
+      ]
     }
   ]
 }
