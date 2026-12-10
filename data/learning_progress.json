@@ -1601,6 +1601,32 @@
       "scheduled_days": null,
       "review_count": 0,
       "lapse_count": 0
+    },
+    {
+      "card_id": "hectic:en_to_ru",
+      "vocabulary_id": "hectic",
+      "mode": "en_to_ru",
+      "state": "new",
+      "due_at": null,
+      "last_review_at": null,
+      "stability_days": null,
+      "difficulty": null,
+      "scheduled_days": null,
+      "review_count": 0,
+      "lapse_count": 0
+    },
+    {
+      "card_id": "hectic:ru_to_en",
+      "vocabulary_id": "hectic",
+      "mode": "ru_to_en",
+      "state": "new",
+      "due_at": null,
+      "last_review_at": null,
+      "stability_days": null,
+      "difficulty": null,
+      "scheduled_days": null,
+      "review_count": 0,
+      "lapse_count": 0
     }
   ],
   "review_history": [],
