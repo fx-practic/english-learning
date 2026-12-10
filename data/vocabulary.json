@@ -246,11 +246,13 @@
         "неинтересный",
         "однообразный",
         "тусклый",
-        "невзрачный"
+        "невзрачный",
+        "тупой",
+        "приглушённый"
       ],
       "example_en": "The town seemed dull after sunset.",
       "example_ru": "После заката город казался скучным.",
-      "usage_note_ru": "Также о цвете, свете или погоде: «тусклый», «пасмурный».",
+      "usage_note_ru": "Также о цвете, свете или погоде: «тусклый», «пасмурный». Произношение: /dʌl/. A dull ache — тупая боль; a dull knife — тупой нож; a dull sound — приглушённый звук.",
       "tags": [
         "travel",
         "uhi-esol"
@@ -601,11 +603,15 @@
         "тронуться",
         "пуститься в дорогу",
         "отправляться",
-        "начать путешествие"
+        "начать путешествие",
+        "приводить в действие",
+        "вызывать",
+        "выделять",
+        "подчёркивать"
       ],
       "example_en": "We set off early to avoid traffic.",
       "example_ru": "Мы выехали рано, чтобы избежать пробок.",
-      "usage_note_ru": "В контексте путешествий — начать путь; другие значения здесь не рассматриваются.",
+      "usage_note_ru": "Произношение: /set ɒf/. Set off on a journey — отправиться в путь; set off an alarm — привести в действие сигнализацию; set off a reaction — вызвать реакцию; set off a colour — выгодно оттенить цвет.",
       "tags": [
         "travel",
         "uhi-esol"
@@ -1248,6 +1254,69 @@
         "everyday",
         "descriptions",
         "work"
+      ]
+    },
+    {
+      "id": "harbour",
+      "english": "harbour",
+      "part_of_speech": "noun / verb",
+      "category": "neutral",
+      "translations_ru": [
+        "гавань",
+        "порт",
+        "укрывать",
+        "давать убежище",
+        "таить",
+        "питать"
+      ],
+      "example_en": "She still harbours doubts about the decision.",
+      "example_ru": "Она всё ещё испытывает сомнения по поводу решения.",
+      "usage_note_ru": "Произношение: /ˈhɑː.bər/. Harbour — британское написание, harbor — американское. A safe harbour — безопасная гавань; harbour doubts — таить сомнения; harbour resentment — таить обиду; harbour a fugitive — укрывать беглеца.",
+      "tags": [
+        "polysemy",
+        "travel",
+        "everyday"
+      ]
+    },
+    {
+      "id": "subtle",
+      "english": "subtle",
+      "part_of_speech": "adjective",
+      "category": "neutral",
+      "translations_ru": [
+        "тонкий",
+        "едва заметный",
+        "неуловимый",
+        "ненавязчивый",
+        "утончённый"
+      ],
+      "example_en": "There is a subtle difference between the two expressions.",
+      "example_ru": "Между двумя выражениями есть едва заметное различие.",
+      "usage_note_ru": "Произношение: /ˈsʌt.əl/; буква b не произносится. Subtle difference — тонкое различие; subtle hint — тонкий намёк; subtle flavour — ненавязчивый вкус. Наречие: subtly.",
+      "tags": [
+        "descriptions",
+        "language"
+      ]
+    },
+    {
+      "id": "vain",
+      "english": "vain",
+      "part_of_speech": "adjective",
+      "category": "negative",
+      "translations_ru": [
+        "тщеславный",
+        "самовлюблённый",
+        "напрасный",
+        "тщетный",
+        "безрезультатный"
+      ],
+      "example_en": "All our efforts were in vain.",
+      "example_ru": "Все наши усилия были напрасны.",
+      "usage_note_ru": "Произношение: /veɪn/. A vain person — тщеславный человек; a vain attempt — тщетная попытка; in vain — напрасно, тщетно. Не путать с vein (вена, жила) и vane (флюгер).",
+      "tags": [
+        "behaviour",
+        "descriptions",
+        "polysemy"
       ]
     }
   ]
