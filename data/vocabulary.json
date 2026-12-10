@@ -1229,6 +1229,26 @@
         "everyday",
         "expressions"
       ]
+    },
+    {
+      "id": "hectic",
+      "english": "hectic",
+      "part_of_speech": "adjective",
+      "category": "negative",
+      "translations_ru": [
+        "суматошный",
+        "напряжённый",
+        "суетливый",
+        "очень насыщенный"
+      ],
+      "example_en": "I've had a hectic week.",
+      "example_ru": "У меня была очень насыщенная неделя.",
+      "usage_note_ru": "Произношение: /ˈhek.tɪk/. О периоде или ситуации с большим количеством дел, спешкой и недостатком времени для отдыха. Hectic day — суматошный день; hectic schedule — напряжённый график; hectic pace — бешеный темп. Сильнее, чем busy.",
+      "tags": [
+        "everyday",
+        "descriptions",
+        "work"
+      ]
     }
   ]
 }
