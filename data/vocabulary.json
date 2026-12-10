@@ -1318,6 +1318,27 @@
         "descriptions",
         "polysemy"
       ]
+    },
+    {
+      "id": "tread",
+      "english": "tread",
+      "part_of_speech": "verb / noun",
+      "category": "neutral",
+      "translations_ru": [
+        "ступать",
+        "шагать",
+        "наступать",
+        "протектор",
+        "проступь ступени"
+      ],
+      "example_en": "Be careful not to tread on the flowers.",
+      "example_ru": "Будь осторожен, не наступи на цветы.",
+      "usage_note_ru": "Произношение: /tred/. Формы: tread — trod — trodden (также trod). Tread on someone's toes — наступить кому-либо на ногу; переносно — задеть чьи-либо интересы. Tread carefully — действовать осторожно; tread water — держаться на плаву; tyre tread — протектор шины. Как существительное также означает горизонтальную поверхность ступени.",
+      "tags": [
+        "movement",
+        "everyday",
+        "polysemy"
+      ]
     }
   ]
 }
