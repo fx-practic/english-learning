@@ -896,6 +896,226 @@
         "rules",
         "education"
       ]
+    },
+    {
+      "id": "funny",
+      "english": "funny",
+      "part_of_speech": "adjective",
+      "category": "neutral",
+      "translations_ru": [
+        "смешной",
+        "забавный",
+        "странный",
+        "подозрительный"
+      ],
+      "example_en": "That's a funny story.",
+      "example_ru": "Это забавная история.",
+      "usage_note_ru": "Funny может означать как смешной, так и странный: a funny smell — странный запах.",
+      "tags": [
+        "humour",
+        "everyday"
+      ]
+    },
+    {
+      "id": "mean",
+      "english": "mean",
+      "part_of_speech": "verb / adjective / noun",
+      "category": "neutral",
+      "translations_ru": [
+        "означать",
+        "иметь в виду",
+        "недобрый",
+        "скупой",
+        "среднее значение"
+      ],
+      "example_en": "What do you mean?",
+      "example_ru": "Что ты имеешь в виду?",
+      "usage_note_ru": "Mean to do something — намереваться; mean to someone — недобрый к кому-либо (be mean to someone); the mean — среднее арифметическое.",
+      "tags": [
+        "polysemy",
+        "everyday"
+      ]
+    },
+    {
+      "id": "fine",
+      "english": "fine",
+      "part_of_speech": "adjective / adverb / noun / verb",
+      "category": "neutral",
+      "translations_ru": [
+        "в порядке",
+        "отличный",
+        "тонкий",
+        "мелкий",
+        "штраф",
+        "штрафовать"
+      ],
+      "example_en": "I'm fine, thank you.",
+      "example_ru": "У меня всё хорошо, спасибо.",
+      "usage_note_ru": "A fine line — тонкая линия; a parking fine — штраф за парковку; fine someone — оштрафовать кого-либо.",
+      "tags": [
+        "polysemy",
+        "everyday"
+      ]
+    },
+    {
+      "id": "plain",
+      "english": "plain",
+      "part_of_speech": "adjective / noun",
+      "category": "neutral",
+      "translations_ru": [
+        "простой",
+        "обычный",
+        "ясный",
+        "без узора",
+        "равнина"
+      ],
+      "example_en": "Please use plain English.",
+      "example_ru": "Пожалуйста, используйте простой английский язык.",
+      "usage_note_ru": "Plain clothes — обычная одежда; plain to see — очевидно; a plain — равнина. Не путать с plane — самолёт или плоскость.",
+      "tags": [
+        "polysemy",
+        "everyday"
+      ]
+    },
+    {
+      "id": "hard",
+      "english": "hard",
+      "part_of_speech": "adjective / adverb",
+      "category": "neutral",
+      "translations_ru": [
+        "твёрдый",
+        "трудный",
+        "тяжёлый",
+        "усердно",
+        "сильно"
+      ],
+      "example_en": "She works hard every day.",
+      "example_ru": "Она усердно работает каждый день.",
+      "usage_note_ru": "Hard work — тяжёлая работа; a hard surface — твёрдая поверхность. Hardly означает «едва» или «почти не», а не «усердно».",
+      "tags": [
+        "polysemy",
+        "everyday"
+      ]
+    },
+    {
+      "id": "train",
+      "english": "train",
+      "part_of_speech": "noun / verb",
+      "category": "neutral",
+      "translations_ru": [
+        "поезд",
+        "тренироваться",
+        "обучать",
+        "готовить"
+      ],
+      "example_en": "We train new staff every month.",
+      "example_ru": "Мы обучаем новых сотрудников каждый месяц.",
+      "usage_note_ru": "Catch a train — сесть на поезд; train for a race — тренироваться перед забегом; train of thought — ход мыслей.",
+      "tags": [
+        "polysemy",
+        "transport",
+        "education"
+      ]
+    },
+    {
+      "id": "still",
+      "english": "still",
+      "part_of_speech": "adverb / adjective / noun / verb",
+      "category": "neutral",
+      "translations_ru": [
+        "всё ещё",
+        "до сих пор",
+        "тем не менее",
+        "неподвижный",
+        "тихий"
+      ],
+      "example_en": "Are you still working?",
+      "example_ru": "Ты всё ещё работаешь?",
+      "usage_note_ru": "Keep still — не двигаться; still water — негазированная вода; still, I agree — тем не менее, я согласен. A still может означать кадр или перегонный аппарат.",
+      "tags": [
+        "polysemy",
+        "everyday"
+      ]
+    },
+    {
+      "id": "over",
+      "english": "over",
+      "part_of_speech": "preposition / adverb / adjective",
+      "category": "neutral",
+      "translations_ru": [
+        "над",
+        "через",
+        "свыше",
+        "более",
+        "законченный"
+      ],
+      "example_en": "The meeting is over.",
+      "example_ru": "Совещание закончилось.",
+      "usage_note_ru": "Over 100 — больше ста; over the bridge — через мост; over the weekend — в течение выходных; start over — начать заново.",
+      "tags": [
+        "polysemy",
+        "everyday"
+      ]
+    },
+    {
+      "id": "pretty",
+      "english": "pretty",
+      "part_of_speech": "adjective / adverb",
+      "category": "positive",
+      "translations_ru": [
+        "симпатичный",
+        "красивый",
+        "довольно",
+        "весьма"
+      ],
+      "example_en": "It is pretty cold outside.",
+      "example_ru": "На улице довольно холодно.",
+      "usage_note_ru": "Как прилагательное означает «симпатичный»; как наречие pretty часто означает quite или fairly и употребляется в разговорной речи.",
+      "tags": [
+        "polysemy",
+        "everyday"
+      ]
+    },
+    {
+      "id": "stand",
+      "english": "stand",
+      "part_of_speech": "verb / noun",
+      "category": "neutral",
+      "translations_ru": [
+        "стоять",
+        "вставать",
+        "выдерживать",
+        "терпеть",
+        "стойка",
+        "позиция"
+      ],
+      "example_en": "I can't stand that noise.",
+      "example_ru": "Я не выношу этот шум.",
+      "usage_note_ru": "Stand up — встать; stand for — обозначать или выступать за; take a stand — занять позицию; a stand — стойка или стенд.",
+      "tags": [
+        "polysemy",
+        "everyday"
+      ]
+    },
+    {
+      "id": "mundane",
+      "english": "mundane",
+      "part_of_speech": "adjective",
+      "category": "negative",
+      "translations_ru": [
+        "обыденный",
+        "будничный",
+        "заурядный",
+        "рутинный",
+        "прозаичный"
+      ],
+      "example_en": "I spent the morning doing mundane tasks.",
+      "example_ru": "Я провёл утро за выполнением рутинных задач.",
+      "usage_note_ru": "Произношение: /mʌnˈdeɪn/. Обычно о повседневных, ничем не примечательных или скучных вещах; также может означать мирской, в противоположность духовному.",
+      "tags": [
+        "everyday",
+        "descriptions"
+      ]
     }
   ]
 }
