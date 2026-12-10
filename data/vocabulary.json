@@ -1339,6 +1339,26 @@
         "everyday",
         "polysemy"
       ]
+    },
+    {
+      "id": "clumsy",
+      "english": "clumsy",
+      "part_of_speech": "adjective",
+      "category": "negative",
+      "translations_ru": [
+        "неуклюжий",
+        "неловкий",
+        "неповоротливый",
+        "топорный"
+      ],
+      "example_en": "I'm so clumsy that I keep dropping things.",
+      "example_ru": "Я такой неуклюжий, что постоянно роняю вещи.",
+      "usage_note_ru": "Произношение: /ˈklʌm.zi/. Clumsy person — неуклюжий человек; clumsy movement — неловкое движение; clumsy wording — неудачная формулировка; clumsy design — топорный дизайн. Может описывать физическую неуклюжесть или неумелое выполнение чего-либо. Наречие: clumsily; существительное: clumsiness.",
+      "tags": [
+        "descriptions",
+        "behaviour",
+        "everyday"
+      ]
     }
   ]
 }
