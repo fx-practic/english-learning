@@ -1192,6 +1192,43 @@
         "descriptions",
         "quantity"
       ]
+    },
+    {
+      "id": "that-will-do",
+      "english": "That'll do",
+      "part_of_speech": "expression",
+      "category": "neutral",
+      "translations_ru": [
+        "этого достаточно",
+        "хватит",
+        "сойдёт",
+        "подойдёт"
+      ],
+      "example_en": "Is this enough milk? — Yes, that'll do.",
+      "example_ru": "Этого молока достаточно? — Да, хватит.",
+      "usage_note_ru": "That'll do = That will do. Означает, что чего-либо достаточно или что это подходит. Вопрос: Will that do? — Этого хватит? Подойдёт? Do здесь означает быть достаточным или подходящим.",
+      "tags": [
+        "everyday",
+        "expressions"
+      ]
+    },
+    {
+      "id": "that-does-it",
+      "english": "That does it",
+      "part_of_speech": "expression",
+      "category": "neutral",
+      "translations_ru": [
+        "всё, готово",
+        "вот и всё",
+        "ну всё, хватит"
+      ],
+      "example_en": "That does it! I've had enough.",
+      "example_ru": "Всё, хватит! С меня достаточно.",
+      "usage_note_ru": "Может обозначать завершение действия или достижение предела терпения. Для спокойного подтверждения достаточности обычно употребляется That'll do; Does it? само по себе не означает «достаточно».",
+      "tags": [
+        "everyday",
+        "expressions"
+      ]
     }
   ]
 }
