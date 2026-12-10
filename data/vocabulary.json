@@ -1116,6 +1116,82 @@
         "everyday",
         "descriptions"
       ]
+    },
+    {
+      "id": "vivid",
+      "english": "vivid",
+      "part_of_speech": "adjective",
+      "category": "positive",
+      "translations_ru": [
+        "яркий",
+        "живой",
+        "выразительный",
+        "отчётливый"
+      ],
+      "example_en": "I have vivid memories of my childhood.",
+      "example_ru": "У меня сохранились яркие воспоминания о детстве.",
+      "usage_note_ru": "Произношение: /ˈvɪv.ɪd/. Vivid colours — яркие цвета; vivid imagination — живое воображение; vivid description — выразительное описание.",
+      "tags": [
+        "descriptions",
+        "memory"
+      ]
+    },
+    {
+      "id": "overcast",
+      "english": "overcast",
+      "part_of_speech": "adjective",
+      "category": "neutral",
+      "translations_ru": [
+        "пасмурный",
+        "облачный",
+        "затянутый облаками"
+      ],
+      "example_en": "It was overcast all day.",
+      "example_ru": "Весь день было пасмурно.",
+      "usage_note_ru": "Произношение: /ˈəʊ.və.kɑːst/. Overcast sky — небо, затянутое облаками. Не обязательно означает дождь.",
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "rough",
+      "english": "rough",
+      "part_of_speech": "adjective / adverb / verb / noun",
+      "category": "neutral",
+      "translations_ru": [
+        "шероховатый",
+        "неровный",
+        "грубый",
+        "тяжёлый",
+        "бурный",
+        "приблизительный"
+      ],
+      "example_en": "We drove along a rough road.",
+      "example_ru": "Мы ехали по неровной дороге.",
+      "usage_note_ru": "Произношение: /rʌf/. Rough estimate — приблизительная оценка; rough sea — бурное море; rough day — тяжёлый день; rough draft — черновик; sleep rough — ночевать на улице. Антоним для поверхности: smooth.",
+      "tags": [
+        "descriptions",
+        "polysemy",
+        "everyday"
+      ]
+    },
+    {
+      "id": "excessive",
+      "english": "excessive",
+      "part_of_speech": "adjective",
+      "category": "negative",
+      "translations_ru": [
+        "чрезмерный",
+        "избыточный",
+        "неумеренный"
+      ],
+      "example_en": "Excessive noise can disturb your sleep.",
+      "example_ru": "Чрезмерный шум может нарушить сон.",
+      "usage_note_ru": "Произношение: /ɪkˈses.ɪv/. О том, что превышает разумную или допустимую меру. Excessive spending — чрезмерные расходы; excessive force — чрезмерное применение силы. Наречие: excessively.",
+      "tags": [
+        "descriptions",
+        "quantity"
+      ]
     }
   ]
 }
