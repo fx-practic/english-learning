@@ -1549,6 +1549,58 @@
       "scheduled_days": null,
       "review_count": 0,
       "lapse_count": 0
+    },
+    {
+      "card_id": "that-will-do:en_to_ru",
+      "vocabulary_id": "that-will-do",
+      "mode": "en_to_ru",
+      "state": "new",
+      "due_at": null,
+      "last_review_at": null,
+      "stability_days": null,
+      "difficulty": null,
+      "scheduled_days": null,
+      "review_count": 0,
+      "lapse_count": 0
+    },
+    {
+      "card_id": "that-will-do:ru_to_en",
+      "vocabulary_id": "that-will-do",
+      "mode": "ru_to_en",
+      "state": "new",
+      "due_at": null,
+      "last_review_at": null,
+      "stability_days": null,
+      "difficulty": null,
+      "scheduled_days": null,
+      "review_count": 0,
+      "lapse_count": 0
+    },
+    {
+      "card_id": "that-does-it:en_to_ru",
+      "vocabulary_id": "that-does-it",
+      "mode": "en_to_ru",
+      "state": "new",
+      "due_at": null,
+      "last_review_at": null,
+      "stability_days": null,
+      "difficulty": null,
+      "scheduled_days": null,
+      "review_count": 0,
+      "lapse_count": 0
+    },
+    {
+      "card_id": "that-does-it:ru_to_en",
+      "vocabulary_id": "that-does-it",
+      "mode": "ru_to_en",
+      "state": "new",
+      "due_at": null,
+      "last_review_at": null,
+      "stability_days": null,
+      "difficulty": null,
+      "scheduled_days": null,
+      "review_count": 0,
+      "lapse_count": 0
     }
   ],
   "review_history": [],
