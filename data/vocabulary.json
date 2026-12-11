@@ -1359,6 +1359,28 @@
         "behaviour",
         "everyday"
       ]
+    },
+    {
+      "id": "hoax",
+      "english": "hoax",
+      "part_of_speech": "noun / verb",
+      "category": "negative",
+      "translations_ru": [
+        "мистификация",
+        "обман",
+        "розыгрыш",
+        "ложное сообщение",
+        "разыгрывать",
+        "обманывать"
+      ],
+      "example_en": "The police confirmed that the bomb threat was a hoax.",
+      "example_ru": "Полиция подтвердила, что сообщение об угрозе взрыва было ложным.",
+      "usage_note_ru": "Произношение: /həʊks/ (брит.). Преднамеренный обман, цель которого — заставить людей поверить в выдумку. A hoax call — ложный звонок; an elaborate hoax — тщательно продуманная мистификация; expose a hoax — разоблачить обман; turn out to be a hoax — оказаться мистификацией. В отличие от scam, hoax не обязательно преследует финансовую выгоду. Как глагол употребляется реже: to hoax someone — разыграть или обмануть кого-либо.",
+      "tags": [
+        "communication",
+        "deception",
+        "everyday"
+      ]
     }
   ]
 }
